@@ -1,24 +1,32 @@
 # Daily Expense Tracker
 
 ## Project Description
-The Daily Expense Tracker is a Python program that helps users record, organize, and monitor their daily expenses. It allows users to add, view, search, update, and delete expense records.
+The Daily Expense Tracker is a simple Python application that helps users record and manage their daily expenses. It allows users to add, view, edit, and delete expense records. It can also calculate total spending and show how much money is spent in each category.
 
 ## Project Objectives
-- To help users keep track of their daily spending.
-- To organize expenses by category.
-- To calculate total expenses.
-- To provide a simple spending summary.
+- Help users keep track of their daily expenses.
+- Organize expenses by date and category.
+- Calculate total spending.
+- Help users understand their spending habits.
 
-## Features
-1. Add Expense
-2. View Expenses
-3. Search Expenses
-4. Update Expenses
-5. Delete Expenses
-6. View Expense Summary
+## Main Features
+1. **Add Expense** – Record a new expense with its date, description, category, and amount.
+2. **View Records** – Display all saved expense records.
+3. **Update Expense** – Edit the details of an existing expense.
+4. **Delete Expense** – Remove an expense record.
+5. **View Summary** – Display total spending, spending by category, and the highest expense.
 
-## Dataset
-The project will use JSON for storing expense records. The provided `ecommerce.json` dataset will serve as a reference for organizing purchase information.
+## Data Storage
+The project uses a JSON file (`data/expenses.json`) to store expense records. This allows the records to remain saved even after the program is closed.
 
-## Documentation
-The project proposal and other related documents can be found in the `/docs` folder.
+## Project Files
+- `main.py` – Contains the main Python program.
+- `data/expenses.json` – Stores the expense records.
+- `docs/Proposal.md` – Contains the project proposal and documentation.
+- `docs/DailyExpenseTrackerFlowchart.png` – Shows the program flow.
+
+## Programming Concepts
+The project uses Python functions, loops, conditional statements, lists, dictionaries, and JSON file handling.
+
+## GitHub Repository
+https://github.com/dasharamirez/CS2Sampaguita_Group3_DailyExpenseTracker
