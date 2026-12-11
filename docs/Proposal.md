@@ -37,7 +37,7 @@ Students and other people who want to monitor and manage their daily spending.
 
 ## 6. Sample Wireframe of the Application
 
-![Daily Expense Tracker Flowchart](DailyExpenseTrackerFlowchart.png)
+![Daily Expense Tracker Flowchart](DailyExpenseTrackerFlowchart.png) 
 
 The flowchart shows how users navigate the main menu and access the Add Expense, View Records, and View Summary features.
 
