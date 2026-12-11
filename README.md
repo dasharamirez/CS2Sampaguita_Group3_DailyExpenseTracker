@@ -1,22 +1,24 @@
-# Project_Template_ComputerScience2
+# Daily Expense Tracker
 
-# 📊 Data Insights Dashboard Project
+## Project Description
+The Daily Expense Tracker is a Python program that helps users record, organize, and monitor their daily expenses. It allows users to add, view, search, update, and delete expense records.
 
-This repository serves as a STARTER TEMPLATE for the Yearlong Programming Project.
+## Project Objectives
+- To help users keep track of their daily spending.
+- To organize expenses by category.
+- To calculate total expenses.
+- To provide a simple spending summary.
 
-## 📂 Repository Structure
-- `/data` → Contains sample JSON datasets you can choose from.
-- `/docs` → Place your project proposal and related documentation here.
-- `README.md` → Basic introduction to your project.
+## Features
+1. Add Expense
+2. View Expenses
+3. Search Expenses
+4. Update Expenses
+5. Delete Expenses
+6. View Expense Summary
 
-## Instructions:
-1. Choose a dataset from the `/data` folder (e.g., students.json, sales.json, movies.json, etc.).
-2. Write your Project Proposal using the provided template (`/docs/proposal_template.md`).
-3. Update this `README.md` to describe your project idea.
-4. Commit and push your changes to GitHub.
+## Dataset
+The project will use JSON for storing expense records. The provided `ecommerce.json` dataset will serve as a reference for organizing purchase information.
 
-##  Getting Started
-- Fork or clone this repository.
-- Open the datasets in the `/data` folder to explore the contents.
-- Follow the proposal template to draft your plan.
-
+## Documentation
+The project proposal and other related documents can be found in the `/docs` folder.
