@@ -1,65 +1,98 @@
 # Daily Expense Tracker
 
 ## 1. Project Title
-Daily Expense Tracker
+**Project Name:** Daily Expense Tracker
 
-## 2. Problem Statement
-Many people have difficulty keeping track of their daily expenses. They may forget how much they spend and where their money goes. This project aims to help users record and manage their expenses.
+## 2. Brief Description
+The Daily Expense Tracker is an application that helps users record and manage their daily expenses. Users can add, view, edit, and delete their expense records. It can also calculate their total spending and show where most of their money goes.
 
-The project will use the provided `ecommerce.json` dataset as a reference for purchase information, such as dates, categories, and amounts.
+## 3. Problem Statement
 
-## 3. Project Objectives
-- To record and organize daily expenses.
-- To help users monitor their spending by category.
-- To calculate and display the total amount spent.
-- To practice Python programming and JSON file handling.
+**Problem Identified:**
 
-## 4. Planned Features
-1. Add a new expense.
-2. View all recorded expenses.
-3. Search for an expense by its description or category.
-4. Update an existing expense.
-5. Delete an expense.
-6. View a summary of total expenses.
-7. Display the category with the highest spending.
+Some people have difficulty keeping track of their daily expenses. They sometimes forget how much money they spend, making it harder to manage their budget. This application can help users organize their expenses and become more aware of their spending habits.
 
-## 5. Planned Inputs and Outputs
+**Target Users / Beneficiaries:**
 
-**Inputs:**
-- Expense date
-- Expense description
-- Expense category
-- Expense amount
-- User's menu choice
+Students and other people who want to monitor and manage their daily spending.
 
-**Outputs:**
-- List of recorded expenses
-- Updated expense records
-- Total amount spent
-- Spending summary by category
-- Highest spending category
-- Messages confirming successful actions
+## 4. Outline of Features
 
-## 6. Logic Plan
+| Feature | Description | Persistent Data Used |
+|---|---|---|
+| Add Expense | Allow users to record their expenses. | Date, category, amount, description |
+| View Records | Show all saved expense records. | Saved expense records |
+| Edit Expense | Allow users to update existing records. | Updated expense information |
+| Delete Expense | Allow users to remove records. | Saved expense records |
+| Expense Summary | Calculate total spending and show expenses by category. | Expense amounts and categories |
 
-**Pseudocode:**
+## 5. Description of Data to be Collected and Stored as Persistent Data
 
-1. Load the expense records from the JSON file.
-2. Display the main menu.
-3. Ask the user to choose an option.
-4. If the user chooses Add Expense, ask for the expense details and save them.
-5. If the user chooses View Expenses, display all recorded expenses.
-6. If the user chooses Search, find and display the matching expense.
-7. If the user chooses Update, modify the selected expense.
-8. If the user chooses Delete, remove the selected expense.
-9. If the user chooses Summary, calculate and display the total expenses and category totals.
-10. Repeat the menu until the user chooses to exit.
-11. Save the updated records to the JSON file before ending the program.
+| Data Field | Description | Purpose / Use |
+|---|---|---|
+| Date | Date of expense | To organize records by date |
+| Category | Type of expense | To group expenses |
+| Amount | Money spent | To calculate total spending |
+| Description | Details about the expense | To identify each expense |
 
-**Flowchart:**
+## 6. Sample Wireframe of the Application
 
-Start → Load JSON File → Display Menu → Choose an Option → Perform Selected Action → Save Changes → Return to Menu → Exit → End
+**Wireframe / Program Flow:**
 
-## 7. GitHub Repository Link
+Start → Main Menu → Choose Feature
+
+- Add Expense → Enter Date, Category, Amount, and Description → Save Record
+- View Records → Display Saved Expenses
+- Edit Expense → Select Record → Update Details
+- Delete Expense → Select Record → Remove Record
+- Expense Summary → Calculate Total Spending and Spending by Category → Display Summary
+
+After completing an action, return to the Main Menu. If the user chooses Exit, end the program.
+
+**Expected Output:**
+
+Example Expense Summary:
+
+```text
+================================
+        EXPENSE SUMMARY
+================================
+Total Spending: PHP 225.00
+
+Spending by Category:
+Food: PHP 120.00
+School: PHP 75.00
+Transportation: PHP 30.00
+
+Highest Expense: Lunch - PHP 120.00
+================================
+```
+
+**Screen Description:**
+
+- Screen 1: Displays the available options: Add Expense, View Records, Edit Expense, Delete Expense, and View Summary.
+- Screen 2: Allows users to enter expense details such as date, category, amount, and description.
+- Screen 3: Displays saved expenses and allows users to edit or delete existing records.
+- Screen 4: Displays the total spending, spending by category, and highest expense.
+
+## 7. Task Schedule and Assigned Team Members
+
+| Task / Activity | Assigned Member(s) | Target Date | Status |
+|---|---|---|---|
+| Project Planning | Dasha Ramirez | 12/9/2026 | Completed |
+| Feature Development | Jadel Calapit | 12/9/2026 | Completed |
+| Data Design | Xavier Magundayao | 12/9/2026 | Completed |
+| Wireframe Creation | Dasha Ramirez | 12/9/2026 | Completed |
+| Documentation | Nathaniel Ursulum | 12/9/2026 | In Progress |
+
+## 8. Additional Notes / Considerations
+
+- The application will be developed using Python.
+- Expense records will be saved in a JSON file so they can still be accessed when the program is reopened.
+- The program will check user inputs to make sure the date, category, and amount are valid.
+- The application will have a simple and user-friendly GUI interface and menu.
+- The program will use functions, loops, and lists to organize and manage expense records.
+
+## GitHub Repository Link
 
 (To be added after copying the repository link.)
