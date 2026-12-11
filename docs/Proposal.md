@@ -97,4 +97,4 @@ Highest Expense: Lunch - PHP 120.00
 
 ## GitHub Repository Link
 
-[(To be added after copying the repository link.)](https://github.com/dasharamirez/CS2Sampaguita_Group3_DailyExpenseTracker)
+(https://github.com/dasharamirez/CS2Sampaguita_Group3_DailyExpenseTracker)
